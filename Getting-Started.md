@@ -8,6 +8,22 @@ This guide gets a local CDN instance running with Docker Compose.
 - Docker Compose
 - Access to ports `911` and `9111`
 
+## Create a Directory
+
+```bash
+mkdir cdn
+cd cdn
+mkdir data # for Flask app
+mkdir pb_data # for PocketBase data
+mkdir pb_public # for PocketBase public files
+```
+
+## Get the Compose File
+
+```bash
+curl -o docker-compose.yml https://raw.githubusercontent.com/SzaBee13/cdn/main/docker-compose.yml
+```
+
 ## Run the Stack
 
 ```bash
