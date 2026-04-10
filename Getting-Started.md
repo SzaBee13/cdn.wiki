@@ -16,9 +16,9 @@ docker-compose up -d
 
 Services:
 
-- CDN app: http://localhost:911
-- PocketBase: http://localhost:9111
-- PocketBase admin UI: http://localhost:9111/_/
+- CDN app: [localhost:911](http://localhost:911)
+- PocketBase: [localhost:9111](http://localhost:9111)
+- PocketBase admin UI: [localhost:9111/_/](http://localhost:9111/_/)
 
 ## First-Time Setup
 

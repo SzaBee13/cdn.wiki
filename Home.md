@@ -31,3 +31,7 @@ Simple CDN is a small file hosting app with PocketBase authentication, optional 
 - Repository README: ../README.md
 - Token guide: ../API_TOKEN_GUIDE.md
 - Changelog pages: ../CHANGELOG/
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](https://github.com/SzaBee13/cdn?tab=MIT-1-ov-file) for details.
